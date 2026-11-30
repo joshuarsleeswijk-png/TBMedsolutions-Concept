@@ -9,7 +9,7 @@
 <meta property="og:title" content="Vale huid en open poriën behandelen met Bloomea | TB Medsolutions"><meta property="og:description" content="Herstel de natuurlijke glow en verfijn de huidtextuur."><meta property="og:url" content="https://www.tbmedsolutions.nl/bloomea/indicaties/vale-huid-porien"><meta property="og:image" content="https://www.tbmedsolutions.nl/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/assets/site.webmanifest">
-<meta name="theme-color" content="#701515">
+<meta name="theme-color" content="#173B4F">
 <script>
 /* Consent Mode v2: alles standaard geweigerd tot de bezoeker kiest in de cookiebanner. */
 window.dataLayer = window.dataLayer || [];
@@ -18,7 +18,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=IBM+Plex+Sans:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Montserrat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=IBM+Plex+Sans:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Montserrat:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
   :root{
     --canvas:#F1F4F0; --paper:#FFFFFF; --ink:#10231F; --ink-soft:#4B5C56; --ink-faint:#7C8C86;
@@ -89,7 +89,14 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   body[data-brand="winback"] #brandHeader .burger span{background:var(--ink);}
   .brand-wordmark{display:none;line-height:0;}
   .brand-wordmark svg{display:block;height:100%;width:auto;}
-  body[data-brand="winback"] #brandLogoLink .mark, body[data-brand="winback"] #brandLogoLink .brand-txt{display:none;}
+  body[data-brand="winback"] #brandLogoLink .mark, body[data-brand="winback"] #brandLogoLink .brand-txt,
+  body[data-brand="bloomea"] #brandLogoLink .mark, body[data-brand="bloomea"] #brandLogoLink .brand-txt,
+  body[data-brand=""] #brandLogoLink .mark, body[data-brand=""] #brandLogoLink .brand-txt{display:none;}
+  body[data-brand="bloomea"] #brandLogoLink .brand-wordmark, body[data-brand=""] #brandLogoLink .brand-wordmark{display:block;}
+  #brandLogoLink .brand-wordmark img{display:block;height:42px;width:auto;}
+  body[data-brand=""] #brandLogoLink .brand-wordmark img{height:48px;}
+  .tb-logo img{display:block;height:44px;width:auto;}
+  @media (max-width:760px){ #brandLogoLink .brand-wordmark img{height:34px;} body[data-brand=""] #brandLogoLink .brand-wordmark img{height:40px;} }
   body[data-brand="winback"] #brandLogoLink .brand-wordmark{display:block;height:34px;color:var(--brand);}
   body[data-brand="winback"] #mobileNavLogo .brand-wordmark{height:28px;}
   body[data-brand="winback"] .footer-wordmark{display:block;height:44px;}
@@ -470,9 +477,11 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
 
   /* result photo gallery on product pages */
   .result-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-  .result-item{position:relative;border-radius:var(--radius-m);overflow:hidden;aspect-ratio:3/4;}
-  .result-item img{width:100%;height:100%;object-fit:cover;}
-  .result-item .rlabel{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(0deg,rgba(16,35,31,.85),transparent);color:#fff;font-size:.82rem;font-weight:600;}
+  .result-item{position:relative;border-radius:var(--radius-m);overflow:hidden;background:#fff;border:1px solid var(--line);}
+  .result-item img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block;background:#fff;}
+  .result-item .rlabel{padding:10px 14px;color:var(--ink-soft);font-size:.82rem;font-weight:600;border-top:1px solid var(--line);}
+  .result-item .rbadge{display:none;}
+  .result-more{margin-top:16px;} .result-more summary{cursor:pointer;font-weight:600;color:var(--brand);padding:10px 0;min-height:44px;display:flex;align-items:center;} .result-more .result-gallery{margin-top:12px;}
   .result-item .rbadge{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:var(--ink);font-family:var(--font-mono);font-size:.7rem;padding:4px 9px;border-radius:6px;font-weight:600;}
 
   .post-row{display:flex;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);}
@@ -686,7 +695,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   .eyebrow::before,.eyebrow::after{display:none!important;content:none!important;}
   .label.light,.eyebrow.light{color:rgba(255,255,255,.75);}
   .bg-brand .label,.bg-ink .label,.lead-box .label{color:rgba(255,255,255,.75);}
-  body[data-brand=""] .label{color:#ba441b;}
+  body[data-brand=""] .label{color:#BA451C;}
   .card-zone,.post-meta,.faq-cat-label,.showcase-num,.spec,.badge,.hero-badge,.mono,.price-from,.rbadge{font-family:var(--font-body);text-transform:none;letter-spacing:0;}
   .card-zone,.post-meta{font-size:.82rem;color:var(--ink-faint);}
   .faq-cat-label{font-size:.9rem;font-weight:600;color:var(--ink);}
@@ -737,9 +746,10 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   body[data-brand=""] #brandMark svg{width:44px;height:36px;}
   body[data-brand=""] .brand-logo .lbl{font-family:'IBM Plex Sans',sans-serif;font-weight:500;letter-spacing:.02em;}
   body[data-brand=""] #brandHeader{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);}
-  body[data-brand=""]{--brand:#ba441b;--brand-dark:#8f2f12;--brand-pale:#f6e3d8;--brand-tint:#fbf3ee;--ink:#2E3545;--ink-soft:#575E6E;--ink-faint:#8B909B;--canvas:#FFFCF9;--line:#EEE4DB;--line-strong:#DCCFC3;}
+  /* TB Medsolutions-huisstijl volgens de stijlkaart: Oceaan #173B4F, Eiland #87ADB5, Klaproos #BA451C, Perzik #E39466, Kleisteen #E8E3DB; letter Host Grotesk (koppen: Quincy CF, Adobe-licentie nodig) */
+  body[data-brand=""]{--brand:#BA451C;--brand-dark:#173B4F;--brand-pale:#F9E3D6;--brand-tint:#F6F4F1;--ink:#173B4F;--ink-soft:#46606F;--ink-faint:#7D8F99;--canvas:#FCFBF9;--line:#E8E3DB;--line-strong:#D6CFC4;--paper:#F6F4F1;--font-display:'Host Grotesk', sans-serif;--font-body:'Host Grotesk', sans-serif;--font-mono:'Host Grotesk', sans-serif;}
   body[data-brand=""] .btn-primary{background:#2E3545;}
-  body[data-brand=""] .btn-primary:hover{background:#ba441b;}
+  body[data-brand=""] .btn-primary:hover{background:#BA451C;}
 
   /* homepage hero */
   .home-hero .wrap{text-align:center;padding-top:56px;padding-bottom:36px;max-width:960px;}
@@ -926,7 +936,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
 <!-- Mobile nav -->
 <div id="mobileNav">
   <div class="mobile-nav-head">
-    <div class="logo" id="mobileNavLogo"><div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;"></div>Bloomea</div>
+    <div class="logo" id="mobileNavLogo"><img src="/assets/logo/bloomea-logo.png" alt="Bloomea" style="height:34px;width:auto;"></div>
     <button class="modal-close" onclick="toggleMobileNav()" aria-label="Sluiten">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg>
     </button>
@@ -958,7 +968,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
       <a href="/bloomea" id="brandLogoLink" class="brand-logo" aria-label="Naar de homepage">
         <div class="mark" id="brandMark">B</div>
         <div class="brand-txt"><span class="lbl" id="brandLbl">Bloomea</span></div>
-        <span class="brand-wordmark" id="brandWordmark" aria-hidden="true"></span>
+        <span class="brand-wordmark" id="brandWordmark" aria-hidden="true"><img src="/assets/logo/bloomea-logo.png" alt="Bloomea"></span>
       </a>
       <a href="/" class="by-tb" id="byTb">by TB Medsolutions</a>
     </div>
@@ -1051,7 +1061,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
         </div>
         <div class="closing-side">
           <p class="label">Waarom nu</p>
-          <p class="body-text">De eerstvolgende demodag is op 22 november in Renswoude, Barneveldsestraat 21. Wie nu kennismaakt, kan daar nog bij zijn.</p>
+          <p class="body-text">Elke maand plannen we een beperkt aantal demo's op locatie. Hoe eerder je kennismaakt, hoe eerder je apparaat er staat.</p>
           <button class="btn btn-brand" onclick="openLead('kennismaking')">Plan een kennismaking</button>
           <p class="cta-sub">We bellen je binnen 48 uur tijdens kantooruren terug. 30 minuten, vrijblijvend.</p>
           <p class="bel-regel ">Of bel direct: <a href="tel:+31611740405">06 11 74 04 05</a></p>
@@ -1091,7 +1101,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   </section></main>
 
 <!-- Cookiebanner (Consent Mode v2). Tracking laadt pas na "Accepteren". -->
-<div id="cookieBanner" role="dialog" aria-label="Cookies">
+<div id="cookieBanner" role="dialog" aria-label="Cookies" class="show">
   <p>We gebruiken cookies om te meten hoe de site wordt gebruikt en om advertenties beter af te stemmen. Alleen met jouw toestemming. <a href="/privacy">Meer over privacy</a></p>
   <div class="cookie-actions"><button class="btn btn-ghost btn-sm" onclick="consentChoice(false)">Alleen noodzakelijk</button><button class="btn btn-primary btn-sm" onclick="consentChoice(true)">Accepteren</button></div>
 </div>
@@ -1112,9 +1122,9 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   <div class="wrap">
     <div class="footer-grid" id="footerGrid">
     <div>
-      <div class="logo" style="color:#fff;margin-bottom:14px;"><div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;"></div>Bloomea</div>
+      <img src="/assets/logo/bloomea-logo-wit.png" alt="Bloomea" style="height:46px;width:auto;margin-bottom:18px;">
       <p style="font-size:.88rem;max-width:260px;">Esthetische technologie voor zichtbaar, meetbaar resultaat.</p>
-      <a href="/" style="display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:.84rem;font-weight:600;color:rgba(255,255,255,.85);"><span class="tb-logo light"><svg viewBox="108 0 193 161" aria-hidden="true"><defs><linearGradient id="tbg" gradientUnits="userSpaceOnUse" x1="93.05" y1="154.981" x2="312.162" y2="28.338"><stop offset="0" stop-color="#701515"></stop><stop offset=".249" stop-color="#ba441b"></stop><stop offset=".453" stop-color="#e29566"></stop><stop offset=".733" stop-color="#ba441b"></stop><stop offset=".954" stop-color="#701515"></stop></linearGradient></defs><path fill="#701515" d="M204.383,130.859c.008-.017.014-.032.022-.048-.011.019-.019.04-.03.059.002-.004.005-.006.008-.011Z"></path><path fill="url(#tbg)" d="M239.774,94.474v-.41c11.34-2.46,20.767-10.247,20.767-22.407,0-14.482-9.154-19.947-32.653-19.81h-7.259c.206,1.764.368,3.807.495,6.012h4.851c12.433,0,19.128,5.465,19.128,15.848,0,11.613-6.012,18.034-18.308,18.034h-10.246v-10.347h-5.142c-2.406,0-4.464-1.729-4.88-4.098-1.216-6.929-2.536-10.807-4.281-12.574-.104-.106-.217-.207-.335-.306.018.841.019,1.787.019,2.871v57.655c0,2.061.022,3.231-.08,4.115-.039.618-.216,1.208-.517,1.755-.008.016-.014.032-.022.048-.002.005-.005.006-.008.011-1.122,1.974-3.801,3.366-6.931,3.366-4.14,0-7.495-2.431-7.495-5.429,0-.093.013-.183.019-.275-.07-.921-.082-2.09-.082-3.59h0V57.722h6.558c1.522,0,2.904.054,4.167.18,8.487.844,11.49,4.98,13.868,18.537h5.142v-7.025c-.09-6.149-.327-13.021-.907-17.567h-71.864c-.957,6.421-1.093,17.488-.957,24.592h4.919c2.459-15.575,6.012-18.717,18.033-18.717h6.422v67.219h0q0,9.017-10.383,10.248v5.191h70.038c22.134,0,34.157-9.154,34.157-26.232,0-14.345-10.521-18.991-26.232-19.674ZM231.166,134.368h-3.963c-9.564,0-10.656-.957-10.656-9.974v-26.641h10.93c14.892,0,22.406,5.465,22.406,17.625,0,12.705-6.695,18.99-18.717,18.99Z"></path><path fill="#701515" d="M204.648,129.055c-.077.667-.226,1.177-.517,1.755.301-.547.478-1.138.517-1.755Z"></path><path fill="url(#tbg)" d="M127.336,140.379c-7.525-13.046-11.854-28.156-11.854-44.268,0-49.024,39.885-88.909,88.909-88.909s88.909,39.885,88.909,88.909c0,16.111-4.33,31.222-11.854,44.268h8.213c6.912-13.259,10.844-28.309,10.844-44.268C300.501,43.115,257.386,0,204.39,0s-96.111,43.115-96.111,96.111c0,15.959,3.932,31.009,10.844,44.268h8.213Z"></path></svg><span class="tb-logo-txt">TB <b>Medsolutions</b></span></span></a>
+      <a href="/" style="display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:.84rem;font-weight:600;color:rgba(255,255,255,.85);"><span class="tb-logo light"><img src="/assets/logo/tb-logo-wit.png" alt="TB Medsolutions" width="120" height="58"></span></a>
       <a href="/winback" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;font-size:.84rem;font-weight:600;color:rgba(255,255,255,.75);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"></path></svg> Fysiotherapeut? Naar Winback</a>
     </div>
     <div><h5>Producten</h5><ul><li><a href="/bloomea/producten/la-fontaine">La Fontaine</a></li><li><a href="/bloomea/producten/neolift">Neolift</a></li><li><a href="/bloomea/producten/neocare-origin">Neocare Origin</a></li><li><a href="/bloomea/producten/neocare-advanced">Neocare Advanced</a></li><li><a href="/bloomea/producten/neocare-elite">Neocare Elite</a></li><li><a href="/bloomea/producten/dr-platon">Dr. Platon</a></li><li><a href="/bloomea/producten/no-needle-meso">No Needle Meso</a></li><li><a href="/bloomea/producten/skin-plus">Skin+ by Bloomea</a></li></ul></div>
@@ -1184,13 +1194,14 @@ const IMG = {
   back3G2:"/assets/back3tx-gallery-2.webp",
   back4Photo:"/assets/back4.webp",
   back3txPhoto:"/assets/back3tx.webp",
-  heroBloomea:"https://tecar.bloomea.eu/wp-content/uploads/2026/06/marilyn-DzV_Sljh.png",
+  heroBloomea:"/assets/media/neocare-elite-banner.webp",
   heroWinback:"https://winbacknl.nl/wp-content/uploads/2026/06/lucas-bernat-salles-FUDhSDFY.jpg",
-  team:"https://cms.tbmedsolutions.nl/assets/team.jpeg",
-  tamaraActie:"https://cms.tbmedsolutions.nl/assets/tamra-in-actie.jpg",
-  tamaraLach:"https://cms.tbmedsolutions.nl/assets/tamara-lachen.jpg",
-  team2:"https://cms.tbmedsolutions.nl/assets/anne,-tamara,-lizette.jpg",
-  team3:"https://cms.tbmedsolutions.nl/assets/img_8691.jpg",
+  team:"/assets/team/tamara-lizette-demo.webp",
+  tamaraActie:"/assets/team/tamara-behandeling.webp",
+  tamaraLach:"/assets/team/tamara-portret.webp",
+  team2:"/assets/team/anne-tamara-lizette.webp",
+  team3:"/assets/team/tamara-portret.webp",
+  lizette:"/assets/team/lizette.webp",
   heroVideoWinback:"/assets/hero-winback.mp4",
   heroVideoBloomea:"/assets/hero-bloomea.mp4",
   financiering1:"https://cms.tbmedsolutions.nl/assets/diensten/financiering-pic-.jpg",
@@ -1200,17 +1211,17 @@ const IMG = {
   training1:"https://cms.tbmedsolutions.nl/assets/diensten/img-20250402-wa0014.jpg",
   training2:"https://cms.tbmedsolutions.nl/assets/diensten/img-20250402-wa0015.jpg",
   training3:"https://cms.tbmedsolutions.nl/assets/diensten/img-20250402-wa0017.jpg",
-  resultCellulite:"https://tecar.bloomea.eu/wp-content/uploads/2026/06/result-cellulite-97LBxcSt.webp",
-  resultAntiage:"https://tecar.bloomea.eu/wp-content/uploads/2026/06/result-antiage-D5bga-Sf.webp",
-  resultVentre:"https://tecar.bloomea.eu/wp-content/uploads/2026/06/result-ventre-Dmzh9igq.webp",
-  marilyn:"https://tecar.bloomea.eu/wp-content/uploads/2026/06/marilyn-DzV_Sljh.png",
+  resultCellulite:"/assets/results/neocare-elite/16.webp",
+  resultAntiage:"/assets/results/neolift/5.webp",
+  resultVentre:"/assets/results/neocare-elite/12.webp",
+  marilyn:"/assets/media/neocare-elite-banner.webp",
   defabio:"https://winbacknl.nl/wp-content/uploads/2026/06/donald-defabio-C0JQFlS2.jpg",
   vaughn:"https://winbacknl.nl/wp-content/uploads/2026/06/benny-vaughn-Dd5dbqH5.webp"
 };
 
 const BRANDS = {
   bloomea:{
-    key:"bloomea", name:"Bloomea", mark:"B", sub:"Aesthetics · by TB Medsolutions",
+    key:"bloomea", name:"Bloomea", mark:"B", logoImg:"/assets/logo/bloomea-logo.png", logoImgWhite:"/assets/logo/bloomea-logo-wit.png", sub:"Aesthetics · by TB Medsolutions",
     tagline:"Esthetische technologie voor zichtbaar, meetbaar resultaat.",
     heroImg:IMG.marketing1, heroVideo:IMG.heroVideoBloomea,
     other:"winback", otherLabel:"Winback", otherMark:"W"
@@ -1289,7 +1300,7 @@ const PRODUCTS = [
    tagline:"Lift je huid. Train je gezicht.",
    desc:"Skin+ is een behandelprotocol voor de Neocare Elite, gericht op huidverjonging en gezichtscontouren. Met TECAR-radiofrequentie, Hi-TENS en Hi-EMS behandel je niet alleen de huid, maar ook de onderliggende gezichtsspieren en weefsels: overactieve spieren ontspannen, spieren met verminderde tonus stimuleren. Zo werk je aan een betere spierbalans, huidkwaliteit en een natuurlijke, stevigere uitstraling.",
    indications:["rimpels-fijne-lijntjes","volumeverlies","spieren"],
-   price:null, img:BF2+"2025/03/marilyn-avec-elite-copie-aspect-ratio-1-1.jpg", depth:6,
+   price:null, img:"/assets/media/skin-plus-4.webp", depth:6,
    usps:["Rimpelvermindering via spierspanning", "Stevigere, beter gedefinieerde gezichtscontouren", "Zonder naalden en zonder hersteltijd"],
    results:[]},
 
@@ -1340,6 +1351,20 @@ function prijsRegel(p){
   if(p.addon) return `Uitbreiding op ${prod(p.addon).name}`;
   return p.price!=null ? `Vanaf €${p.price}/mnd · leasen mogelijk` : "Investering op aanvraag";
 }
+
+/* Voor/na per apparaat, aangeleverd door TB Medsolutions (eigen resultaten en Bloomea Frankrijk; aantal behandelingen staat in de foto).
+   BACK White: uit de Winback Women-presentatie. */
+const RESULT_SETS = {
+  "la-fontaine":[34,37,38,39,42,43,45,46,47,48,49,52,53,56,57,58,60,62],
+  "neocare-elite":[11,12,13,14,15,16,17,18,19],
+  "neocare-origin":[21,22,23,24,25,26],
+  "skin-plus":[1,2,3,4,5,6,7],
+  "neocare-advanced":[27,28,29,30,31,32],
+  "neolift":[3,4,5,6,7,8,9],
+  "no-needle-meso":["voor-na",64,65,66,67],
+  "back-white":[56,61,66,38]
+};
+PRODUCTS.forEach(p=>{ const set=RESULT_SETS[p.id]; if(set) p.results=set.map(n=>({img:`/assets/results/${p.id}/${n}.webp`, label: p.id==='back-white' ? "Voor en na (bron: Winback)" : `Voor en na met ${p.name}`})); });
 
 const INDICATIONS = [
   {id:"acne-littekens", brand:"bloomea", name:"(Acné)littekens", summary:"Stimuleer huidherstel en bereik een egalere, gezondere huid.",
@@ -1551,17 +1576,17 @@ function subbrandBadgeStyle(pid){
    BACK4 / BACK3TX: officiële Winback-productfotografie (BACK SERIES). BACK White: nog aan te leveren door Tamara/Charlie. */
 const BF = "https://www.bloomea.fr/wp-content/uploads/";
 const PRODUCT_MEDIA = {
-  "la-fontaine":     {device:BF+"2025/01/3-device-profil-1024x943.jpg", gallery:[BF+"2025/01/16-neck-treatment.jpg", BF+"2025/01/fontaine-pourquoi-e1742417078161.jpg"]},
-  "neolift":         {device:BF+"2025/01/capture-decran-2025-03-19-a-230726.png", gallery:[BF+"2025/01/neolift-e1742398758687.jpg", BF+"2025/03/bracelets-aspect-ratio-350-520-5.jpg"]},
-  "neocare-origin":  {device:BF+"2025/01/neocare-origin-e1742412348480.jpg", gallery:[BF+"2025/01/neocare-origin-1.jpg", BF+"2025/03/anti-age-aspect-ratio-350-520-3.png"]},
-  "neocare-advanced":{device:BF+"2025/01/neocare-advance-technologie.jpg", gallery:[BF+"2025/01/neocare-advanced-pourquoi.jpg", BF+"2024/12/innovation-pieces-a-main-scaled.jpg"]},
-  "neocare-elite":   {device:BF+"2025/01/capture-decran-2025-03-19-a-184022.png", gallery:[BF+"2025/01/estheticienne-neocare-elite.png", BF+"2025/03/marilyn-avec-elite-copie-aspect-ratio-1-1.jpg"]},
-  "dr-platon":       {device:"https://cms.tbmedsolutions.nl/assets/dr-platon-foto.webp", gallery:["https://cms.tbmedsolutions.nl/assets/dr-platon-foto-2.webp"]},
+  "la-fontaine":     {device:"/assets/media/la-fontaine-device.webp", gallery:["/assets/media/la-fontaine-banner.webp","/assets/media/la-fontaine-behandeling.webp","/assets/media/la-fontaine-2.webp","/assets/media/la-fontaine-3.webp"]},
+  "neolift":         {device:BF+"2025/01/capture-decran-2025-03-19-a-230726.png", gallery:["/assets/media/neolift-banner.webp", BF+"2025/01/neolift-e1742398758687.jpg"]},
+  "neocare-origin":  {device:"/assets/media/neocare-origin-apparaat.webp", gallery:["/assets/media/neocare-origin-banner.webp", BF+"2025/01/neocare-origin-1.jpg"]},
+  "neocare-advanced":{device:"/assets/media/neocare-advanced-banner.webp", gallery:[BF+"2025/01/neocare-advanced-pourquoi.jpg", BF+"2025/01/neocare-advance-technologie.jpg"]},
+  "neocare-elite":   {device:"/assets/media/neocare-elite-apparaat.webp", gallery:["/assets/media/neocare-elite-banner.webp", BF+"2025/01/estheticienne-neocare-elite.png"]},
+  "dr-platon":       {device:"/assets/media/dr-platon-1.webp", gallery:["/assets/media/dr-platon-2.webp","/assets/media/dr-platon-3.webp"]},
   "no-needle-meso":  {device:"https://cms.tbmedsolutions.nl/assets/hero/no-needle-meso-2.png", gallery:[]},
   "back4":           {device:IMG.back4Photo, gallery:[IMG.back4G1, IMG.back4G2]},
   "back3tx":         {device:IMG.back3txPhoto, gallery:[IMG.back3G1, IMG.back3G2]},
-  "back-white":      {device:IMG.back4Photo, caption:"Op de foto: BACK4. BACK White is hetzelfde apparaat in een witte behuizing.", gallery:[]},
-  "skin-plus":       {device:BF+"2025/01/capture-decran-2025-03-19-a-184022.png", caption:"Skin+ draait op de Neocare Elite.", gallery:[]}
+  "back-white":      {device:"/assets/media/back-white-1.webp", gallery:["/assets/media/back-white-2.webp","/assets/media/back-white-3.webp","/assets/media/winback-women.webp"]},
+  "skin-plus":       {device:"/assets/media/skin-plus-apparaat.webp", caption:"Skin+ draait op de Neocare Elite.", gallery:["/assets/media/skin-plus-1.webp","/assets/media/skin-plus-2.webp","/assets/media/skin-plus-3.webp"]}
 };
 function productHeroMedia(p){
   const M = PRODUCT_MEDIA[p.id]||{};
@@ -1707,7 +1732,7 @@ function brandEvents(b){ const today=new Date(); today.setHours(0,0,0,0); return
 function brandTesti(b){ return TESTIMONIALS.filter(x=>x.brand===b); }
 
 const TB_MARK = '<svg viewBox="108 0 193 161" aria-hidden="true"><defs><linearGradient id="tbg" gradientUnits="userSpaceOnUse" x1="93.05" y1="154.981" x2="312.162" y2="28.338"><stop offset="0" stop-color="#701515"/><stop offset=".249" stop-color="#ba441b"/><stop offset=".453" stop-color="#e29566"/><stop offset=".733" stop-color="#ba441b"/><stop offset=".954" stop-color="#701515"/></linearGradient></defs>' + TB_MARK_PATHS + '</svg>';
-function tbLogo(light){ return `<span class="tb-logo ${light?'light':''}">${TB_MARK}<span class="tb-logo-txt">TB <b>Medsolutions</b></span></span>`; }
+function tbLogo(light){ return `<span class="tb-logo ${light?'light':''}"><img src="/assets/logo/${light?'tb-logo-wit':'tb-logo-kleur'}.png" alt="TB Medsolutions" width="120" height="58"></span>`; }
 function applyBrandChrome(brand){
   document.body.setAttribute("data-brand", brand||"");
   document.getElementById("brandHeader").style.display = "block";
@@ -1715,9 +1740,9 @@ function applyBrandChrome(brand){
   const nav = document.getElementById("brandNav");
   if(!B){
     /* Moedermerk-header op de homepage en de vaste pagina's */
-    document.getElementById("brandMark").innerHTML = TB_MARK;
+    document.getElementById("brandMark").innerHTML = "";
     document.getElementById("brandLbl").innerHTML = "TB <b>Medsolutions</b>";
-    document.getElementById("brandWordmark").innerHTML = "";
+    document.getElementById("brandWordmark").innerHTML = '<img src="/assets/logo/tb-logo-kleur.png" alt="TB Medsolutions" width="120" height="58">';
     document.getElementById("brandLogoLink").href = "/";
     document.getElementById("byTb").style.display = "none";
     document.getElementById("switchBtn").style.display = "none";
@@ -1729,12 +1754,12 @@ function applyBrandChrome(brand){
   }
   if(B.logoSvg){ document.getElementById("brandMark").innerHTML = B.logoSvg; } else { document.getElementById("brandMark").textContent = B.mark; }
   document.getElementById("brandLbl").textContent = B.name;
-  document.getElementById("brandWordmark").innerHTML = B.wordmark||"";
+  document.getElementById("brandWordmark").innerHTML = B.logoImg ? `<img src="${B.logoImg}" alt="${B.name}">` : (B.wordmark||"");
   document.getElementById("brandLogoLink").href = `/${brand}`;
   document.getElementById("byTb").style.display = "";
   const sw = document.getElementById("switchBtn"); sw.style.display = ""; sw.href = `/${B.other}`;
   sw.textContent = brand==="bloomea" ? "Fysiotherapeut? Naar Winback" : "Huidspecialist? Naar Bloomea";
-  document.getElementById("mobileNavLogo").innerHTML = B.wordmark ? `<span class="brand-wordmark" style="display:block;color:var(--brand);">${B.wordmark}</span>` : `<div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;">${B.logoSvg||""}</div>${B.name}`;
+  document.getElementById("mobileNavLogo").innerHTML = B.logoImg ? `<img src="${B.logoImg}" alt="${B.name}" style="height:34px;width:auto;">` : B.wordmark ? `<span class="brand-wordmark" style="display:block;color:var(--brand);">${B.wordmark}</span>` : `<div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;">${B.logoSvg||""}</div>${B.name}`;
 
   nav.innerHTML = navConfig(brand).map(item=>{
     if(item.href) return `<div class="bnav-item"><a class="bnav-link" href="${item.href}">${item.label}</a></div>`;
@@ -1751,7 +1776,7 @@ function applyBrandChrome(brand){
 
   document.getElementById("footerGrid").innerHTML = `
     <div>
-      ${B.wordmark ? `<div class="brand-wordmark footer-wordmark" style="color:#fff;margin-bottom:18px;">${B.wordmark}</div>` : `<div class="logo" style="color:#fff;margin-bottom:14px;"><div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;">${B.logoSvg||""}</div>${B.name}</div>`}
+      ${B.logoImgWhite ? `<img src="${B.logoImgWhite}" alt="${B.name}" style="height:46px;width:auto;margin-bottom:18px;">` : B.wordmark ? `<div class="brand-wordmark footer-wordmark" style="color:#fff;margin-bottom:18px;">${B.wordmark}</div>` : `<div class="logo" style="color:#fff;margin-bottom:14px;"><div class="mark" style="background:var(--brand);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;">${B.logoSvg||""}</div>${B.name}</div>`}
       <p style="font-size:.88rem;max-width:260px;">${B.tagline}</p>
       <a href="/" style="display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:.84rem;font-weight:600;color:rgba(255,255,255,.85);">${tbLogo(true)}</a>
       <a href="/${B.other}" style="display:inline-flex;align-items:center;gap:7px;margin-top:12px;font-size:.84rem;font-weight:600;color:rgba(255,255,255,.75);">${icon("swap")} ${brand==="bloomea" ? "Fysiotherapeut? Naar Winback" : "Huidspecialist? Naar Bloomea"}</a>
@@ -1895,7 +1920,7 @@ function aboutBlock(){
       <p class="label">Het team</p>
       <h2 class="h3" style="margin-bottom:30px;">Je trainer is een collega uit het vak, geen helpdesk.</h2>
       <div class="grid grid-3">
-        <div class="card reveal"><div class="card-media"><img src="${IMG.team}" alt="Team TB Medsolutions" loading="lazy"></div><div class="card-body"><h4 style="font-size:1rem;">Het volledige team</h4><p>Training, ondersteuning en advies van mensen met jarenlange praktijkervaring.</p></div></div>
+        <div class="card reveal"><div class="card-media"><img src="${IMG.team}" alt="Tamara en Lizette tijdens een demodag" loading="lazy"></div><div class="card-body"><h4 style="font-size:1rem;">Tamara en Lizette op een demodag</h4><p>Training, ondersteuning en advies van mensen met jarenlange praktijkervaring.</p></div></div>
         <div class="card reveal"><div class="card-media"><img src="${IMG.team2}" alt="Anne, Tamara en Lizette" loading="lazy"></div><div class="card-body"><h4 style="font-size:1rem;">Anne, Tamara en Lizette</h4><p>Samen verantwoordelijk voor trainingen, demodagen en klantbegeleiding.</p></div></div>
         <div class="card reveal"><div class="card-media"><img src="${IMG.tamaraLach}" alt="Tamara de Boer" loading="lazy"></div><div class="card-body"><h4 style="font-size:1rem;">Tamara de Boer</h4><p>Oprichter. 16 jaar schoonheidsspecialist en eigenaar van twee huidklinieken.</p></div></div>
       </div>
@@ -2078,8 +2103,9 @@ function resultsOf(brand){
   const out=[]; brandProducts(brand).forEach(p=>(p.results||[]).forEach(r=>{ if(r.img && !out.find(x=>x.img===r.img)) out.push({img:r.img,label:r.label,product:p.name,salon:r.salon||""}); }));
   return out;
 }
+function resultItem(r){ return `<div class="result-item reveal"><img src="${r.img}" alt="${r.label}" loading="lazy" width="800" height="600"><div class="rlabel">${r.label}</div></div>`; }
 function bewijsBlock(brand){
-  const res = resultsOf(brand).slice(0,4);
+  const res = brandProducts(brand).map(p=>(p.results||[])[0]).filter(Boolean).slice(0,6);
   const studies = brandStudies(brand).slice(0,3);
   const testi = brandTesti(brand);
   return `
@@ -2094,7 +2120,7 @@ function bewijsBlock(brand){
         <div><b>80° → 115°</b><span>Kniebuiging na behandeling</span></div>
       </div>
       <p style="font-size:.78rem;color:var(--ink-faint);margin-top:10px;">Retrospectieve studie met de BACK4, 89 patiënten, 2022-2025, gemiddeld acht sessies van 25 minuten. Observationeel, zonder controlegroep. Bron: Winback White Paper 2026.</p>` : ""}
-      ${res.length ? `<div class="result-gallery" style="margin-top:36px;">${res.map(r=>`<div class="result-item reveal"><img src="${r.img}" alt="${r.label}" loading="lazy"><span class="rbadge">Voor/na</span><div class="rlabel">${r.label}${r.salon?` · ${r.salon}`:""}</div></div>`).join("")}</div>` : ""}
+      ${res.length ? `<div class="result-gallery" style="margin-top:36px;">${res.map(resultItem).join("")}</div>` : ""}
       ${testi.length ? `<div class="testi-row" style="margin-top:36px;">${testi.map(testiCard).join("")}</div>` : ""}
       ${SITE_CONFIG.googleReviewScore ? `<p class="body-text google-line" style="margin-top:18px;"><span class="gstars" aria-hidden="true">★★★★★</span> <b>${SITE_CONFIG.googleReviewScore}</b> op Google${SITE_CONFIG.googleReviewCount?`, ${SITE_CONFIG.googleReviewCount} reviews`:""} · <a href="${SITE_CONFIG.googleMapsUrl}" target="_blank" rel="noopener">Bekijk op Google</a></p>` : ""}
       ${studies.length ? `<div class="grid grid-3" style="margin-top:36px;">${studies.map(st=>`<a class="loc-card reveal" href="/${brand}/studies/${st.id}"><b>${st.title}</b><p class="bron">${st.ref}</p><p style="margin-top:8px;font-size:.9rem;color:var(--ink-soft);">${st.summary.slice(0,120)}…</p></a>`).join("")}</div>` : ""}
@@ -2322,7 +2348,7 @@ function renderProduct(brand, id){
           <p class="prijs-regel">${prijs}${isNeocare ? ` · Instappen vanaf €18.900 · Demomodel beschikbaar` : ""}</p>
           <div class="hero-cta-row">
             <button class="btn btn-primary" onclick="openLead('demo','${p.name}')">Plan een kennismaking</button>
-            ${brand==='winback' ? `<a class="btn btn-ghost" href="#downloads">Download de White Paper</a>` : p.id==='skin-plus' ? `<a class="btn btn-ghost" href="${SKIN_URL}" target="_blank" rel="noopener">Naar de lancering</a>` : `<a class="btn btn-ghost" href="/bloomea/evenementen">Bekijk de demodagen</a>`}
+            ${brand==='winback' ? `<a class="btn btn-ghost" href="#downloads">Download de White Paper</a>` : p.id==='skin-plus' ? `<a class="btn btn-ghost" href="#resultaten">Bekijk resultaten</a>` : `<a class="btn btn-ghost" href="/bloomea/evenementen">Bekijk de demodagen</a>`}
           </div>
           <p class="cta-sub">${callbackLine()}</p>
           ${belRegel()}
@@ -2391,7 +2417,7 @@ function renderProduct(brand, id){
       <div class="loc-card" style="padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
         <div style="max-width:640px;"><p class="label">Nieuw: uitbreiding op Neocare Elite</p>
           <h2 class="h3">Skin+ by Bloomea. Lift je huid, train je gezicht.</h2>
-          <p class="body-text" style="margin-top:8px;">Een gezichtsprotocol van 15 minuten dat naast de huid ook de gezichtsspieren behandelt. Lancering op 23 en 24 november in Renswoude.</p></div>
+          <p class="body-text" style="margin-top:8px;">Een gezichtsprotocol van 15 minuten dat naast de huid ook de gezichtsspieren behandelt.</p></div>
         <a class="btn btn-primary" href="/bloomea/producten/skin-plus">Bekijk Skin+</a>
       </div>
     </div>
@@ -2400,24 +2426,25 @@ function renderProduct(brand, id){
   <section class="tight">
     <div class="wrap">
       <div class="loc-card" style="padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
-        <div style="max-width:640px;"><p class="label">Lancering</p>
-          <h2 class="h3">Live workshop op 23 en 24 november in Renswoude</h2>
-          <p class="body-text" style="margin-top:8px;">Zie Skin+ in actie, leer welke gezichtsspieren je ontspant en welke je stimuleert, en wat het je salon oplevert.</p></div>
-        <a class="btn btn-primary" href="${SKIN_URL}" target="_blank" rel="noopener">Meld je aan</a>
+        <div style="max-width:640px;"><p class="label">Zelf ervaren</p>
+          <h2 class="h3">Zie Skin+ in actie op een demodag</h2>
+          <p class="body-text" style="margin-top:8px;">Ervaar welke gezichtsspieren je ontspant en welke je stimuleert, en wat het je salon oplevert. In Renswoude, Heesch of Lemmer, of in je eigen salon.</p></div>
+        <a class="btn btn-primary" href="/kennismaking">Plan een demo</a>
       </div>
     </div>
   </section>` : ""}
 
   <!-- 4. BEWIJS: alleen echte beelden, reviews en cijfers -->
   ${results.length ? `
-  <section class="bg-tint tight">
+  <section class="bg-tint tight" id="resultaten">
     <div class="wrap">
       <p class="label">Resultaten</p>
       <h2 class="h3" style="margin-bottom:26px;">Voor en na met ${p.name}</h2>
       <div class="result-gallery">
-        ${results.map(r=>`<div class="result-item reveal"><img src="${r.img}" alt="${r.label}" loading="lazy"><span class="rbadge">Voor/na</span><div class="rlabel">${r.label}${r.salon?` · ${r.salon}`:""}</div></div>`).join("")}
+        ${results.slice(0,6).map(resultItem).join("")}
       </div>
-      <p style="font-size:.78rem;color:var(--ink-faint);margin-top:16px;">Resultaten verschillen per klant, huidtype, klachtbeeld en behandelfrequentie.</p>
+      ${results.length>6 ? `<details class="result-more"><summary>Bekijk alle ${results.length} resultaten</summary><div class="result-gallery">${results.slice(6).map(resultItem).join("")}</div></details>` : ""}
+      <p style="font-size:.78rem;color:var(--ink-faint);margin-top:16px;">${brand==='winback' ? 'Beelden uit de Winback Women-presentatie.' : 'Resultaten uit de praktijk van TB Medsolutions en van Bloomea Frankrijk.'} Resultaten verschillen per klant, huidtype, klachtbeeld en behandelfrequentie.</p>
     </div>
   </section>` : ""}
   ${inBeeld.length ? `

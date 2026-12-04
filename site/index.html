@@ -759,13 +759,9 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
     radial-gradient(720px 460px at 0% 0%,rgba(43,114,122,.20),rgba(43,114,122,0) 70%),
     radial-gradient(720px 460px at 100% 0%,rgba(234,87,45,.20),rgba(234,87,45,0) 70%),
     linear-gradient(180deg,#F1EBE2 0%,#F6F2EC 100%);}
-  .hx-intro{display:grid;grid-template-columns:1.55fr 1fr;gap:48px;align-items:end;padding-top:34px;padding-bottom:26px;}
-  .hx-h1{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.08;max-width:22ch;}
-  .hx-intro .lede{margin-top:14px;max-width:58ch;}
-  .hx-intro-cta{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:22px 24px;background:rgba(255,255,255,.72);border:1px solid #E8E3DB;border-radius:var(--radius-m);backdrop-filter:blur(6px);}
-  .hx-intro-cta .btn{width:100%;justify-content:center;background:#BA451C!important;}
-  .hx-intro-cta .btn:hover{background:#8F2F12!important;}
-  .hx-intro-cta .cta-sub,.hx-intro-cta .bel-regel{margin:0;font-size:.88rem;}
+  .hx-intro{padding-top:38px;padding-bottom:28px;text-align:center;}
+  .hx-h1{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.08;max-width:26ch;margin:0 auto;}
+  .hx-intro .lede{margin:14px auto 0;max-width:64ch;}
   .hx-gate{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;width:calc(100% - 56px);max-width:1480px;margin:0 auto;}
   .hx-panel{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(520px,70vh,720px);border-radius:var(--radius-l);overflow:hidden;color:#fff;isolation:isolate;transition:flex .4s ease, box-shadow .3s ease, transform .3s ease;box-shadow:0 18px 44px -22px rgba(23,59,79,.55);}
   .hx-panel:hover{transform:translateY(-4px);box-shadow:0 28px 60px -24px rgba(23,59,79,.7);}
@@ -829,31 +825,20 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   .hx-m-bl h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.08;color:#fff;}
   .hx-m-bl li{color:rgba(255,255,255,.9);} .hx-m-bl li::before{background:#CFE2E4;}
   .hx-m-bl .hx-cta{background:#fff;color:#1E4F55;}
-  .hx-m-wb{background:#FFFBF5;color:#2E3545;border:1px solid #F1E5D9;background-image:radial-gradient(520px 340px at 100% 0%,rgba(248,168,124,.42),rgba(248,168,124,0) 70%);}
-  .hx-m-logo-wb{display:inline-block;color:#2E3545;padding-bottom:10px;border-bottom:3px solid #EA572D;margin-bottom:18px;}
+  .hx-m-wb{background:linear-gradient(135deg,#C2441D 0%,#EA572D 55%,#F5832F 100%);color:#fff;}
+  .hx-m-logo-wb{display:inline-block;color:#fff;padding-bottom:10px;border-bottom:3px solid #fff;margin-bottom:18px;}
   .hx-m-logo-wb svg{display:block;height:48px;width:auto;}
-  .hx-m-wb h3{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.15rem,1.6vw,1.5rem);line-height:1.2;color:#2E3545;}
-  .hx-m-wb li::before{background:#EA572D;}
-  .hx-m-wb .hx-cta{background:#EA572D;color:#fff;}
-  .hx-m-wb .hx-merk-img{background:#fff;border-top:1px solid #F1E5D9;}
+  .hx-m-wb h3{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.15rem,1.6vw,1.5rem);line-height:1.2;color:#fff;}
+  .hx-m-wb li{color:rgba(255,255,255,.94);} .hx-m-wb li::before{background:#fff;}
+  .hx-m-wb .hx-cta{background:#fff;color:#C2441D;}
+  .hx-merk-img img{object-fit:cover!important;} .hx-merk-img{aspect-ratio:3/2;}
   /* bestaande blokken op de homepage: warme vlakken in plaats van wit en donkerblauw */
   body[data-brand=""] #app>section.bg-paper{background:#FBEDE3;}
   body[data-brand=""] #app>section.bg-paper .two-col>img{box-shadow:18px 18px 0 #E39466;}
   body[data-brand=""] #app>section.bg-ink{background:linear-gradient(120deg,#8F2F12 0%,#BA451C 48%,#E39466 100%);}
   body[data-brand=""] .closing-block{background:#FCFBF9;}
-  /* footer: Kleisteen uit de stijlkaart in plaats van donkerblauw */
-  body[data-brand=""] footer{background:#E8E3DB;color:#46606F;border-top:5px solid #BA451C;}
-  body[data-brand=""] footer h5{color:#173B4F;}
-  body[data-brand=""] footer a{color:#46606F;} body[data-brand=""] footer a:hover{color:#BA451C;}
-  body[data-brand=""] .footer-bottom{border-top-color:#D6CFC4;color:#7D8F99;}
-  body[data-brand=""]:not([data-footer]) footer [style*="rgba(255"], body[data-brand=""]:not([data-footer]) footer .footer-kvk, body[data-brand=""]:not([data-footer]) footer li{color:#7D8F99!important;}
-  body[data-footer="oceaan"] footer{background:#173B4F!important;color:rgba(255,255,255,.7)!important;border-top:0!important;}
-  body[data-footer="klaproos"] footer{background:#8F2F12!important;color:rgba(255,255,255,.8)!important;border-top:0!important;}
-  body[data-footer="oceaan"] footer h5,body[data-footer="klaproos"] footer h5{color:#fff!important;}
-  body[data-footer="oceaan"] footer a,body[data-footer="klaproos"] footer a{color:rgba(255,255,255,.7)!important;}
-  body[data-footer="oceaan"] .footer-bottom,body[data-footer="klaproos"] .footer-bottom{border-top-color:rgba(255,255,255,.15)!important;color:rgba(255,255,255,.5)!important;}
   @media (max-width:900px){
-    .hx-intro{grid-template-columns:1fr;gap:20px;padding-top:28px;}
+    .hx-intro{padding-top:26px;text-align:left;}
     .hx-gate{grid-template-columns:1fr;width:calc(100% - 32px);}
     .hx-panel{min-height:440px;border-radius:var(--radius-m);}
     .hx-top{padding:24px 22px 0;} .hx-body{padding:0 22px 30px;}
@@ -1763,7 +1748,7 @@ function footerContactCol(brand){
 function tbFooter(){
   return `
     <div>
-      <a href="/" class="tb-foot-logo" style="display:inline-block;margin-bottom:14px;">${tbLogo(false)}</a>
+      <a href="/" class="tb-foot-logo" style="display:inline-block;margin-bottom:14px;">${tbLogo(true)}</a>
       <p style="font-size:.88rem;max-width:280px;">Behandelapparatuur met training en begeleiding, voor huidspecialisten en fysiotherapeuten. Opgericht door Tamara de Boer.</p>
     </div>
     <div><h5>Bloomea</h5><ul><li><a href="/bloomea">Voor huidspecialisten</a></li><li><a href="/bloomea/producten">Apparatuur</a></li><li><a href="/bloomea/indicaties">Indicaties</a></li><li><a href="/bloomea/totaaloplossingen">Service en ondersteuning</a></li></ul></div>
@@ -1908,11 +1893,6 @@ function renderGate(){
         <h1 class="h1 hx-h1">Behandelapparatuur met training en begeleiding, voor huidspecialisten en fysiotherapeuten.</h1>
         <p class="lede">Bloomea voor de salon en huidkliniek, Winback voor de fysiopraktijk. Geleverd door een team dat zelf uit de behandelkamer komt.</p>
       </div>
-      <div class="hx-intro-cta">
-        <button class="btn btn-primary" onclick="openLead('kennismaking')">Plan een kennismaking</button>
-        <p class="cta-sub">${callbackLine()}</p>
-        ${belRegel()}
-      </div>
     </div>
     <div class="hx-gate">
       <a href="/bloomea" class="hx-panel hx-bloomea">
@@ -1978,7 +1958,7 @@ function renderGate(){
             <ul><li>Werkt tot 6 cm diep: huid, bindweefsel en spier</li><li>Apparatuur vanaf €2.799, lease of gespreid betalen</li><li>Bloomea Academy en trainingsmomenten per apparaat</li></ul>
             <span class="hx-cta">Naar Bloomea ${icon("arrow")}</span>
           </div>
-          <div class="hx-merk-img"><img src="/assets/media/neocare-elite-apparaat.webp" alt="Bloomea Neocare Elite" loading="lazy"></div>
+          <div class="hx-merk-img"><img src="/assets/media/neocare-elite-display.webp" alt="Bloomea Neocare Elite met het scherm aan" loading="lazy"></div>
         </a>
         <a href="/winback" class="hx-merk hx-m-wb reveal">
           <div class="hx-merk-txt">

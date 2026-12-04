@@ -16,6 +16,7 @@ const SRC=path.resolve(__dirname,'..'), DIST=path.resolve(__dirname,'../../dist'
   }
   const today=new Date().toISOString().slice(0,10);
   fs.writeFileSync(path.join(DIST,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+routes.filter(r=>!noindex.includes(r)).map(r=>`  <url><loc>${SITE}${r==='/'?'/':r}</loc><lastmod>${today}</lastmod></url>`).join('\n')+'\n</urlset>\n');
+  fs.writeFileSync(path.join(DIST,'llms.txt'),`# TB Medsolutions\n\n> Distributeur van Bloomea en Winback in Nederland. Behandelapparatuur met training, marketing en financiering voor schoonheidsspecialisten, huidklinieken en fysiotherapeuten. Opgericht door Tamara de Boer. Locaties in Heesch, Renswoude en Lemmer.\n\n## Merken\n- [Bloomea](${SITE}/bloomea): esthetische apparatuur voor huidverbetering, anti-aging en bodyshaping\n- [Winback](${SITE}/winback): TECAR-apparatuur voor pijn, herstel en revalidatie, CE-gecertificeerd medisch hulpmiddel\n\n## Apparatuur\n- [Bloomea-apparatuur](${SITE}/bloomea/producten)\n- [Winback-apparatuur](${SITE}/winback/producten)\n\n## Contact\n- [Plan een kennismaking](${SITE}/kennismaking)\n- [Over ons](${SITE}/over-ons)\n`);
   fs.writeFileSync(path.join(DIST,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /bedankt\nSitemap: ${SITE}/sitemap.xml\n`);
 /* Oude tbmedsolutions.nl-adressen (stand 30-11-2026) naar de nieuwe structuur */
 const OLD=[['/producten','/bloomea/producten'],['/producten/noneedlemeso','/bloomea/producten/no-needle-meso'],

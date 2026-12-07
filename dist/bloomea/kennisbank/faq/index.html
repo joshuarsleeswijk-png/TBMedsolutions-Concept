@@ -751,6 +751,137 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
   body[data-brand=""] .btn-primary{background:#2E3545;}
   body[data-brand=""] .btn-primary:hover{background:#BA451C;}
 
+
+  /* ===== HOMEPAGE v3: keuze prominenter, merkidentiteit Bloomea en Winback, warme TB-vlakken ===== */
+  body[data-brand=""]{background:#F6F2EC;}
+  .hx-hero{padding:0 0 28px;background:
+    radial-gradient(720px 460px at 0% 0%,rgba(43,114,122,.20),rgba(43,114,122,0) 70%),
+    radial-gradient(720px 460px at 100% 0%,rgba(234,87,45,.20),rgba(234,87,45,0) 70%),
+    linear-gradient(180deg,#F1EBE2 0%,#F6F2EC 100%);}
+  .hx-intro{padding-top:38px;padding-bottom:28px;text-align:center;}
+  .hx-h1{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.08;max-width:26ch;margin:0 auto;}
+  .hx-intro .lede{margin:14px auto 0;max-width:64ch;}
+  .hx-gate{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;width:calc(100% - 56px);max-width:1480px;margin:0 auto;}
+  .hx-panel{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(520px,70vh,720px);border-radius:var(--radius-l);overflow:hidden;color:#fff;isolation:isolate;transition:flex .4s ease, box-shadow .3s ease, transform .3s ease;box-shadow:0 18px 44px -22px rgba(23,59,79,.55);}
+  .hx-panel:hover{transform:translateY(-4px);box-shadow:0 28px 60px -24px rgba(23,59,79,.7);}
+  .hx-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s ease;}
+  .hx-panel:hover .hx-img{transform:scale(1.05);}
+  .hx-dim{position:absolute;inset:0;z-index:-1;transition:opacity .4s ease;}
+  .hx-bloomea .hx-dim{background:linear-gradient(180deg,rgba(30,79,85,.80) 0%,rgba(43,114,122,.30) 38%,rgba(15,42,46,.92) 100%);}
+  .hx-winback .hx-dim{background:linear-gradient(180deg,rgba(29,31,38,.82) 0%,rgba(122,38,9,.28) 40%,rgba(29,31,38,.94) 100%);}
+  .hx-winback::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,#7A2609 0%,#B4360F 24%,#EA572D 50%,#F5832F 74%,#F3C69A 100%);}
+  .hx-bloomea::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,#1E4F55,#2B727A 50%,#CFE2E4);}
+  .hx-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:34px 40px 0;}
+  .hx-logo-bl{height:78px;width:auto;}
+  .hx-logo-wb{display:block;color:#fff;padding-bottom:12px;border-bottom:3px solid #EA572D;}
+  .hx-logo-wb svg{display:block;height:56px;width:auto;}
+  .hx-tag{font-size:.8rem;font-weight:600;padding:8px 14px;border-radius:100px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);backdrop-filter:blur(6px);white-space:nowrap;}
+  .hx-body{padding:0 40px 44px;}
+  .hx-body h2{color:#fff;margin:0 0 10px;max-width:15ch;}
+  .hx-bloomea .hx-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(2.2rem,3.6vw,3.5rem);line-height:1.02;letter-spacing:-.01em;}
+  .hx-winback .hx-body h2{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.6rem,2.6vw,2.5rem);line-height:1.08;letter-spacing:.01em;}
+  .hx-body p{color:rgba(255,255,255,.85);font-size:1.02rem;margin:0;}
+  .hx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+  .hx-chips span{font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:100px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);}
+  .hx-winback .hx-chips span{border-radius:6px;font-family:'Montserrat',sans-serif;letter-spacing:.03em;}
+  .hx-cta{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:15px 28px;min-height:48px;border-radius:100px;font-weight:700;font-size:.98rem;transition:transform .18s ease;}
+  .hx-cta svg{width:18px;height:18px;}
+  .hx-bloomea .hx-cta{background:#fff;color:#1E4F55;}
+  .hx-winback .hx-cta{background:#EA572D;color:#fff;}
+  .hx-panel:hover .hx-cta,.hx-merk:hover .hx-cta{transform:translateX(4px);}
+  .hx-seam{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:#FCFBF9;display:grid;place-items:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);border:5px solid #F6F2EC;pointer-events:none;}
+  .hx-seam img{width:58px;height:auto;}
+  /* bewijs */
+  .hx-facts{padding:26px 0 70px;}
+  .hx-fact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .hx-fact{background:#fff;border:1px solid #E8E3DB;border-radius:var(--radius-m);padding:20px 22px 20px 26px;display:flex;flex-direction:column;gap:4px;position:relative;overflow:hidden;}
+  .hx-fact::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;}
+  .hx-f-tb::before{background:#BA451C;} .hx-f-bl::before{background:#2B727A;} .hx-f-wb::before{background:#EA572D;}
+  .hx-fact b{font-family:var(--font-display);font-size:1.3rem;color:var(--ink);}
+  .hx-f-bl b{color:#1E4F55;} .hx-f-wb b{color:#C2441D;}
+  .hx-fact span{font-size:.9rem;color:var(--ink-soft);}
+  /* wat je krijgt */
+  .hx-krijgt{background:#E8E3DB;position:relative;}
+  .hx-krijgt::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#2B727A 0%,#87ADB5 30%,#E39466 62%,#EA572D 100%);}
+  .hx-usp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px;}
+  .hx-usp{background:#FCFBF9;border-radius:var(--radius-m);padding:28px;box-shadow:0 10px 30px -18px rgba(23,59,79,.35);}
+  .hx-num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#BA451C;color:#fff;font-weight:700;margin-bottom:16px;}
+  .hx-usp h4{font-size:1.1rem;margin-bottom:8px;}
+  .hx-usp p{color:var(--ink-soft);font-size:.96rem;}
+  /* twee merken */
+  .hx-merken{background:#F6F2EC;}
+  .hx-merk-row{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;}
+  .hx-merk{display:flex;flex-direction:column;border-radius:var(--radius-l);overflow:hidden;transition:transform .3s ease, box-shadow .3s ease;}
+  .hx-merk:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift);}
+  .hx-merk-txt{padding:36px 36px 30px;flex:1;}
+  .hx-merk ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:9px;margin-top:18px;}
+  .hx-merk li{position:relative;padding-left:22px;font-size:.98rem;}
+  .hx-merk li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;}
+  .hx-merk-img{aspect-ratio:16/9;overflow:hidden;background:#fff;}
+  .hx-merk-img img{width:100%;height:100%;object-fit:contain;}
+  .hx-m-bl{background:#2B727A;color:#fff;}
+  .hx-m-bl .hx-m-logo{height:70px;width:auto;margin-bottom:18px;}
+  .hx-m-bl h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.08;color:#fff;}
+  .hx-m-bl li{color:rgba(255,255,255,.9);} .hx-m-bl li::before{background:#CFE2E4;}
+  .hx-m-bl .hx-cta{background:#fff;color:#1E4F55;}
+  .hx-m-wb{background:linear-gradient(135deg,#C2441D 0%,#EA572D 55%,#F5832F 100%);color:#fff;}
+  .hx-m-logo-wb{display:inline-block;color:#fff;padding-bottom:10px;border-bottom:3px solid #fff;margin-bottom:18px;}
+  .hx-m-logo-wb svg{display:block;height:48px;width:auto;}
+  .hx-m-wb h3{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.15rem,1.6vw,1.5rem);line-height:1.2;color:#fff;}
+  .hx-m-wb li{color:rgba(255,255,255,.94);} .hx-m-wb li::before{background:#fff;}
+  .hx-m-wb .hx-cta{background:#fff;color:#C2441D;}
+  .hx-merk-img img{object-fit:cover!important;} .hx-merk-img{aspect-ratio:3/2;}
+  /* bestaande blokken op de homepage: warme vlakken in plaats van wit en donkerblauw */
+  body[data-brand=""] #app>section.bg-paper{background:#FBEDE3;}
+  body[data-brand=""] #app>section.bg-paper .two-col>img{box-shadow:18px 18px 0 #E39466;}
+  body[data-brand=""] #app>section.bg-ink{background:linear-gradient(120deg,#8F2F12 0%,#BA451C 48%,#E39466 100%);}
+  body[data-brand=""] .closing-block{background:#FCFBF9;}
+  @media (max-width:900px){
+    .hx-intro{padding-top:26px;text-align:left;}
+    .hx-gate{grid-template-columns:1fr;width:calc(100% - 32px);}
+    .hx-panel{min-height:440px;border-radius:var(--radius-m);}
+    .hx-top{padding:24px 22px 0;} .hx-body{padding:0 22px 30px;}
+    .hx-logo-bl{height:58px;} .hx-logo-wb svg{height:42px;}
+    .hx-seam{width:68px;height:68px;} .hx-seam img{width:42px;}
+    .hx-tag{display:none;}
+    .hx-fact-row,.hx-usp-row,.hx-merk-row{grid-template-columns:1fr;}
+    .hx-merk-txt{padding:26px 22px;}
+    body[data-brand=""] #app>section.bg-paper .two-col>img{box-shadow:10px 10px 0 #E39466;}
+  }
+
+  /* homepage: zekerheden, ervaring, in het kort en veelgestelde vragen */
+  .hx-intro .lede a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
+  .hx-kies{margin:18px auto 0;text-align:center;max-width:none;width:100%;font-weight:700;font-size:.95rem;color:#BA451C;}
+  .hx-kies::after{content:"";display:block;width:2px;height:16px;background:#BA451C;margin:8px auto 0;}
+  .hx-zeker{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;}
+  .hx-zeker li{position:relative;padding-left:28px;font-weight:600;color:var(--ink);font-size:.98rem;}
+  .hx-zeker li::before{content:"";position:absolute;left:0;top:.15em;width:18px;height:18px;border-radius:50%;background:#BA451C;}
+  .hx-zeker li::after{content:"";position:absolute;left:6px;top:.38em;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);}
+  .hx-ervaring{background:#173B4F;color:#fff;padding:72px 0;}
+  .hx-erv-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;}
+  .hx-quote{margin:0;}
+  .hx-quote blockquote{margin:0;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.5;font-weight:500;border-left:4px solid #E39466;padding-left:24px;}
+  .hx-quote figcaption{margin-top:18px;padding-left:28px;color:rgba(255,255,255,.85);font-size:.96rem;}
+  .hx-quote figcaption b{color:#fff;}
+  .hx-quote figcaption span{display:block;margin-top:6px;font-size:.82rem;color:rgba(255,255,255,.6);}
+  .hx-erv-cta{background:#FCFBF9;color:#173B4F;border-radius:var(--radius-l);padding:30px;}
+  .hx-erv-cta .body-text{margin:10px 0 18px;}
+  .hx-erv-cta .btn{background:#BA451C!important;width:100%;justify-content:center;}
+  .hx-erv-cta .cta-sub{margin-top:10px;font-size:.88rem;}
+  .hx-faq{background:#F6F2EC;}
+  .hx-faq-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;align-items:start;}
+  .hx-kort{background:#fff;border:1px solid #E8E3DB;border-radius:var(--radius-l);padding:30px;position:sticky;top:100px;}
+  .hx-kort dl{margin:18px 0 0;}
+  .hx-kort dl>div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-top:1px solid #E8E3DB;}
+  .hx-kort dt{font-weight:700;color:#BA451C;font-size:.9rem;}
+  .hx-kort dd{margin:0;font-size:.96rem;color:var(--ink);}
+  .hx-faq .faq-q{min-height:48px;}
+  @media (max-width:900px){
+    .hx-kies{text-align:left;} .hx-kies::after{margin-left:0;}
+    .hx-erv-grid,.hx-faq-grid{grid-template-columns:1fr;gap:28px;}
+    .hx-kort{position:static;padding:22px;} .hx-kort dl>div{grid-template-columns:1fr;gap:2px;}
+    .hx-ervaring{padding:52px 0;}
+  }
   /* homepage hero */
   .home-hero .wrap{text-align:center;padding-top:56px;padding-bottom:36px;max-width:960px;}
   .home-h1{font-size:clamp(2rem,4.4vw,3.6rem);margin:0 auto;max-width:18ch;}
@@ -1748,7 +1879,7 @@ function footerContactCol(brand){
 function tbFooter(){
   return `
     <div>
-      <a href="/" style="display:inline-block;margin-bottom:14px;">${tbLogo(true)}</a>
+      <a href="/" class="tb-foot-logo" style="display:inline-block;margin-bottom:14px;">${tbLogo(true)}</a>
       <p style="font-size:.88rem;max-width:280px;">Behandelapparatuur met training en begeleiding, voor huidspecialisten en fysiotherapeuten. Opgericht door Tamara de Boer.</p>
     </div>
     <div><h5>Bloomea</h5><ul><li><a href="/bloomea">Voor huidspecialisten</a></li><li><a href="/bloomea/producten">Apparatuur</a></li><li><a href="/bloomea/indicaties">Indicaties</a></li><li><a href="/bloomea/totaaloplossingen">Service en ondersteuning</a></li></ul></div>
@@ -1884,68 +2015,168 @@ function locationsBlock(){
   </section>`;
 }
 function renderGate(){
+  const wbMark = BRANDS.winback.wordmark;
   return `
-  <!-- STAP 1: één H1 over beide merken, daaronder per merk één regel doelgroep -->
-  <section class="home-hero">
-    <div class="wrap">
-      <h1 class="h1 home-h1">Behandelapparatuur met training en begeleiding, voor huidspecialisten en fysiotherapeuten.</h1>
-      <p class="lede">Bloomea voor de salon en huidkliniek, Winback voor de fysiopraktijk. Geleverd door een team dat zelf uit de behandelkamer komt.</p>
-      <div class="hero-cta-row">
-        <button class="btn btn-primary" onclick="openLead('kennismaking')">Plan een kennismaking</button>
-        <p class="cta-sub">${callbackLine()}</p>
+  <!-- STAP 1: één H1 over beide merken, direct daaronder de keuze tussen de twee merken -->
+  <section class="hx-hero">
+    <div class="wrap hx-intro">
+      <div>
+        <h1 class="h1 hx-h1">Behandelapparatuur met training en begeleiding, voor huidspecialisten en fysiotherapeuten.</h1>
+        <p class="lede">TB Medsolutions is distributeur van <a href="/bloomea">Bloomea</a> en <a href="/winback">Winback</a> in Nederland. Bloomea voor de salon en huidkliniek, Winback voor de fysiopraktijk. Geleverd door een team dat zelf uit de behandelkamer komt.</p>
+        <p class="hx-kies">Kies jouw vakgebied</p>
       </div>
-      ${belRegel()}
     </div>
-    <div class="gate-full">
-      <a href="/bloomea" class="gate-panel gp-bloomea">
-        <video class="gp-img" autoplay muted loop playsinline preload="metadata" poster="${IMG.marilyn}"><source src="${IMG.heroVideoBloomea}" type="video/mp4"></video>
-        <div class="gp-dim"></div><div class="gp-grad"></div>
-        <div class="gate-panel-body">
-          <h2>Bloomea</h2>
-          <p>Voor schoonheidsspecialisten en huidklinieken: huidverbetering, anti-aging en bodyshaping.</p>
-          <span class="gate-cta">Ontdek Bloomea ${icon("arrow")}</span>
+    <div class="hx-gate">
+      <a href="/bloomea" class="hx-panel hx-bloomea">
+        <video class="hx-img" autoplay muted loop playsinline preload="metadata" poster="${IMG.marilyn}"><source src="${IMG.heroVideoBloomea}" type="video/mp4"></video>
+        <div class="hx-dim"></div>
+        <div class="hx-top"><img src="/assets/logo/bloomea-logo-wit.png" alt="Bloomea" class="hx-logo-bl"><span class="hx-tag">Voor huidspecialisten</span></div>
+        <div class="hx-body">
+          <h2>Huidverbetering, anti-aging en bodyshaping.</h2>
+          <p>Voor schoonheidsspecialisten en huidklinieken.</p>
+          <div class="hx-chips"><span>La Fontaine</span><span>Neolift</span><span>Neocare</span><span>Skin+</span></div>
+          <span class="hx-cta">Ontdek Bloomea ${icon("arrow")}</span>
         </div>
       </a>
-      <a href="/winback" class="gate-panel gp-winback">
-        <img class="gp-img" src="${IMG.heroWinback}" alt="Behandeling met Winback" loading="lazy">
-        <div class="gp-dim"></div><div class="gp-grad"></div>
-        <div class="gate-panel-body">
-          <h2>Winback</h2>
-          <p>Voor fysiotherapeuten en medisch specialisten: pijn, herstel en revalidatie.</p>
-          <span class="gate-cta">Ontdek Winback ${icon("arrow")}</span>
+      <a href="/winback" class="hx-panel hx-winback">
+        <img class="hx-img" src="${IMG.heroWinback}" alt="Behandeling met Winback">
+        <div class="hx-dim"></div>
+        <div class="hx-top"><span class="hx-logo-wb" role="img" aria-label="Winback">${wbMark}</span><span class="hx-tag">Voor fysiotherapeuten</span></div>
+        <div class="hx-body">
+          <h2>Pijn, herstel en revalidatie.</h2>
+          <p>Voor fysiotherapeuten en medisch specialisten.</p>
+          <div class="hx-chips"><span>BACK4</span><span>BACK3TX</span><span>BACK White</span></div>
+          <span class="hx-cta">Ontdek Winback ${icon("arrow")}</span>
         </div>
       </a>
     </div>
   </section>
 
-  <!-- STAP 4: bewijs direct onder de keuze -->
-  <section class="tight">
+  <!-- STAP 4: bewijs direct onder de keuze, per merk in de eigen kleur -->
+  <section class="hx-facts">
     <div class="wrap">
-      <div class="fact-strip">
-        <div><b>${SITE_CONFIG.googleReviewScore} op Google</b><span>${SITE_CONFIG.googleReviewCount} reviews · <a href="${SITE_CONFIG.googleMapsUrl}" target="_blank" rel="noopener">bekijk</a></span></div>
-        <div><b>3e Bloomea-distributeur</b><span>van 56 landen (2025)</span></div>
-        <div><b>Winback in 55 landen</b><span>15.000 apparaten, 300 ziekenhuizen en klinieken</span></div>
+      <div class="hx-fact-row">
+        <div class="hx-fact hx-f-tb"><b>${SITE_CONFIG.googleReviewScore} op Google</b><span>${SITE_CONFIG.googleReviewCount} reviews · <a href="${SITE_CONFIG.googleMapsUrl}" target="_blank" rel="noopener">bekijk</a></span></div>
+        <div class="hx-fact hx-f-bl"><b>3e Bloomea-distributeur</b><span>van 56 landen (2025)</span></div>
+        <div class="hx-fact hx-f-wb"><b>Winback in 55 landen</b><span>15.000 apparaten, 300 ziekenhuizen en klinieken</span></div>
       </div>
     </div>
   </section>
 
   <!-- STAP 2 + 5: wat je krijgt, concreet -->
-  <section class="bg-paper">
+  <section class="hx-krijgt">
     <div class="wrap">
       <p class="label">Wat je krijgt</p>
-      <h2 class="h2" style="max-width:720px;">Je koopt geen apparaat. Je koopt een behandeling die klanten kopen, en een team dat je helpt tot het loopt.</h2>
-      <div class="usp-row" style="margin-top:36px;">
-        <div class="usp reveal"><h4>Een dag praktijktraining bij levering</h4><p>Bij levering trainen we jou en je team in jouw salon of praktijk. Daarna onbeperkt bijscholing: trainingsmomenten op locatie, de Academy met trainingsvideo's en updates via de groepsapp.</p></div>
-        <div class="usp reveal"><h4>Toegang tot de Academy</h4><p>100+ masterclasses over huid, fascia, voeding, hormonen, bedrijfsstrategie en marketing.</p></div>
-        <div class="usp reveal"><h4>Als klant bereik je ons 24/7</h4><p>Een vraag tijdens een behandeling? Je appt een collega uit het vak, ook buiten kantooruren. Geen anonieme helpdesk.</p></div>
+      <h2 class="h2" style="max-width:760px;">Je koopt geen apparaat. Je koopt een behandeling die klanten kopen, en een team dat je helpt tot het loopt.</h2>
+      <div class="hx-usp-row">
+        <div class="hx-usp reveal"><span class="hx-num">1</span><h4>Een dag praktijktraining bij levering</h4><p>Bij levering trainen we jou en je team in jouw salon of praktijk. Daarna onbeperkt bijscholing: trainingsmomenten op locatie, de Academy met trainingsvideo's en updates via de groepsapp.</p></div>
+        <div class="hx-usp reveal"><span class="hx-num">2</span><h4>Toegang tot de Academy</h4><p>100+ masterclasses over huid, fascia, voeding, hormonen, bedrijfsstrategie en marketing.</p></div>
+        <div class="hx-usp reveal"><span class="hx-num">3</span><h4>Als klant bereik je ons 24/7</h4><p>Een vraag tijdens een behandeling? Je appt een collega uit het vak, ook buiten kantooruren. Geen anonieme helpdesk.</p></div>
+      </div>
+      <ul class="hx-zeker">
+        <li>Kennismaking van 30 minuten, vrijblijvend</li>
+        <li>Demo in je eigen praktijk</li>
+        <li>2 jaar garantie op hardware, 1 jaar op accessoires</li>
+        <li>Lease of gespreid betalen</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Ervaring van een klant, met de vervolgstap ernaast -->
+  <section class="hx-ervaring">
+    <div class="wrap hx-erv-grid">
+      <figure class="hx-quote reveal">
+        <blockquote>Dankzij de demodagen had ik het eerste apparaat al binnen één dag terugverdiend. Het tweede binnen drie maanden en het duurste binnen vijf, al hadden we dat in het beste seizoen ingepland. Mijn omzet is verviervoudigd en we hebben een tweede vestiging kunnen openen.</blockquote>
+        <figcaption><b>Gina</b>, salonhouder, werkt met meerdere Bloomea-apparaten<span>Ervaring van één klant. Resultaten verschillen per salon.</span></figcaption>
+      </figure>
+      <div class="hx-erv-cta">
+        <h2 class="h3">Benieuwd wat het jouw praktijk oplevert?</h2>
+        <p class="body-text">In 30 minuten lopen we samen door je behandelmenu, je agenda en wat een apparaat daarin verandert.</p>
+        <button class="btn btn-primary" onclick="openLead('kennismaking')">Plan een kennismaking</button>
+        <p class="cta-sub">${callbackLine()}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Twee merken, elk in de eigen huisstijl -->
+  <section class="hx-merken">
+    <div class="wrap">
+      <p class="label">Twee merken, één team</p>
+      <h2 class="h2" style="max-width:720px;">Kies de wereld die bij jouw praktijk past.</h2>
+      <div class="hx-merk-row">
+        <a href="/bloomea" class="hx-merk hx-m-bl reveal">
+          <div class="hx-merk-txt">
+            <img src="/assets/logo/bloomea-logo-wit.png" alt="Bloomea" class="hx-m-logo">
+            <h3>Zichtbaar resultaat bij klanten waar je nu op vastloopt.</h3>
+            <ul><li>Werkt tot 6 cm diep: huid, bindweefsel en spier</li><li>Apparatuur vanaf €2.799, lease of gespreid betalen</li><li>Bloomea Academy en trainingsmomenten per apparaat</li></ul>
+            <span class="hx-cta">Naar Bloomea ${icon("arrow")}</span>
+          </div>
+          <div class="hx-merk-img"><img src="/assets/media/neocare-elite-display.webp" alt="Bloomea Neocare Elite met het scherm aan" loading="lazy"></div>
+        </a>
+        <a href="/winback" class="hx-merk hx-m-wb reveal">
+          <div class="hx-merk-txt">
+            <span class="hx-m-logo hx-m-logo-wb" role="img" aria-label="Winback">${wbMark}</span>
+            <h3>Sneller herstel bij klachten waar je handen alleen niet verder komen.</h3>
+            <ul><li>TECAR, HiEMS en HiTENS in één apparaat</li><li>CE-gecertificeerd medisch hulpmiddel (CE 0068)</li><li>Winback Physio en Winback Women</li></ul>
+            <span class="hx-cta">Naar Winback ${icon("arrow")}</span>
+          </div>
+          <div class="hx-merk-img"><img src="${IMG.back4Photo}" alt="Winback BACK4" loading="lazy"></div>
+        </a>
       </div>
     </div>
   </section>
 
   ${aboutBlock()}
+
+  <section class="hx-faq">
+    <div class="wrap hx-faq-grid">
+      <div class="hx-kort">
+        <p class="label">In het kort</p>
+        <h2 class="h3">TB Medsolutions in zes feiten</h2>
+        <dl>
+          <div><dt>Wat</dt><dd>Distributeur van Bloomea en Winback in Nederland</dd></div>
+          <div><dt>Voor wie</dt><dd>Schoonheidsspecialisten, huidklinieken, fysiotherapeuten en medisch specialisten</dd></div>
+          <div><dt>Opgericht door</dt><dd>Tamara de Boer, 16 jaar schoonheidsspecialist</dd></div>
+          <div><dt>Locaties</dt><dd>Heesch, Renswoude en Lemmer</dd></div>
+          <div><dt>Inbegrepen</dt><dd>Praktijktraining, Academy, marketing en financiering</dd></div>
+          <div><dt>Garantie</dt><dd>2 jaar op hardware, 1 jaar op accessoires</dd></div>
+        </dl>
+      </div>
+      <div>
+        <p class="label">Veelgestelde vragen</p>
+        <h2 class="h3" style="margin-bottom:18px;">Antwoorden vóór het gesprek</h2>
+        ${HOME_FAQ.map((f,i)=>`
+        <div class="faq-item${i===0?' open':''}" onclick="this.classList.toggle('open')">
+          <button class="faq-q">${f.q}${icon("plus")}</button>
+          <div class="faq-a"><p class="body-text">${f.a}</p></div>
+        </div>`).join("")}
+      </div>
+    </div>
+  </section>
+
   ${locationsBlock()}
   ${closingBlock(null)}
   `;
+}
+/* Vragen op de homepage; dezelfde tekst gaat als FAQ-schema mee voor Google en AI-zoekmachines. Alleen feiten die TB Medsolutions heeft aangeleverd. */
+const HOME_FAQ = [
+  {q:"Wat doet TB Medsolutions?", a:"TB Medsolutions levert behandelapparatuur van Bloomea en Winback aan salons, huidklinieken en fysiopraktijken in Nederland, met training, marketing en financiering erbij. Het bedrijf is opgericht door Tamara de Boer, 16 jaar schoonheidsspecialist en eigenaar van twee huidklinieken."},
+  {q:"Wat is het verschil tussen Bloomea en Winback?", a:"Bloomea is esthetische apparatuur voor schoonheidsspecialisten en huidklinieken: huidverbetering, anti-aging en bodyshaping. Winback is TECAR-apparatuur voor fysiotherapeuten en medisch specialisten: pijn, herstel en revalidatie. Winback is een CE-gecertificeerd medisch hulpmiddel (CE 0068)."},
+  {q:"Wat kost een apparaat?", a:"We bieden apparatuur aan vanaf €2.799. Je kunt leasen of gespreid betalen, met of zonder aanbetaling. De investering voor jouw situatie bespreken we in de kennismaking."},
+  {q:"Krijg ik training bij mijn apparaat?", a:"Ja. Bij levering trainen we jou en je team een dag in je eigen salon of praktijk. Daarna krijg je onbeperkt bijscholing: trainingsmomenten op locatie, de Academy met 100+ masterclasses en updates via de groepsapp."},
+  {q:"Kan ik een apparaat eerst zien en uitproberen?", a:"Ja. We geven een demo in je eigen praktijk of op een van onze locaties in Heesch, Renswoude of Lemmer. Je behandelt dan zelf."},
+  {q:"Welke garantie krijg ik?", a:"Op de hardware geldt 2 jaar garantie, op accessoires 1 jaar."},
+  {q:"Hoe snel hoor ik iets na een aanvraag?", a:"We bellen je binnen 48 uur tijdens kantooruren terug voor een vrijblijvend gesprek van 30 minuten. Ben je klant, dan bereik je ons 24/7, ook via WhatsApp."}
+];
+function homeSchema(){
+  const U=SITE_CONFIG.siteUrl;
+  return [{"@context":"https://schema.org","@type":"Organization","@id":U+"/#organisatie","name":"TB Medsolutions","url":U+"/","logo":U+"/assets/logo/tb-logo-kleur.png",
+    "description":"Distributeur van Bloomea en Winback in Nederland. Behandelapparatuur met training en begeleiding voor huidspecialisten en fysiotherapeuten.",
+    "founder":{"@type":"Person","name":"Tamara de Boer"},"telephone":SITE_CONFIG.phone,"email":SITE_CONFIG.email,"vatID":SITE_CONFIG.btw,"areaServed":"NL",
+    "brand":[{"@type":"Brand","name":"Bloomea"},{"@type":"Brand","name":"Winback"}],
+    "location":[["Hoofdkantoor en magazijn","Vinkelsestraat 46","Heesch"],["Demo- en trainingslocatie Renswoude","Barneveldsestraat 21","Renswoude"],["Demo- en trainingslocatie Lemmer","Taanderij 6A","Lemmer"]].map(l=>({"@type":"Place","name":l[0],"address":{"@type":"PostalAddress","streetAddress":l[1],"addressLocality":l[2],"addressCountry":"NL"}}))},
+   {"@context":"https://schema.org","@type":"WebSite","name":"TB Medsolutions","url":U+"/","inLanguage":"nl-NL","publisher":{"@id":U+"/#organisatie"}},
+   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":HOME_FAQ.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))}];
 }
 
 /* === Bouwstenen voor de 7-stappen-opbouw (merk- en productpagina's) === */
@@ -2873,7 +3104,7 @@ const LEGAL = {
 function routeMeta(parts){
   const site="TB Medsolutions";
   const b = parts[0]; const B = BRANDS[b]; const p1=parts[1], p2=parts[2];
-  if(!parts.length) return {t:"TB Medsolutions | Behandelapparatuur met training en begeleiding", d:"Bloomea-apparatuur voor huidspecialisten en Winback-apparatuur voor fysiotherapeuten, geleverd met training, marketing en financiering. Plan een kennismaking."};
+  if(!parts.length) return {t:"Bloomea en Winback apparatuur in Nederland | TB Medsolutions", d:"TB Medsolutions levert Bloomea-apparatuur aan huidspecialisten en Winback TECAR-apparatuur aan fysiotherapeuten in Nederland. Met training, marketing en financiering. Apparatuur vanaf €2.799."};
   if(b==="kennismaking") return {t:`Plan een kennismaking | ${site}`, d:"Laat je gegevens achter, dan bellen we je terug voor een vrijblijvend gesprek van 30 minuten over wat de apparatuur je praktijk oplevert."};
   if(b==="bedankt") return {t:`Bedankt | ${site}`, d:"We hebben je aanvraag ontvangen en nemen snel contact met je op."};
   if(b==="privacy") return {t:`Privacyverklaring | ${site}`, d:"Hoe TB Medsolutions omgaat met je persoonsgegevens."};
@@ -2901,6 +3132,8 @@ function applyRouteMeta(parts){
   const set=(sel,attr,val)=>{ const el=document.querySelector(sel); if(el) el.setAttribute(attr,val); };
   set('meta[name="description"]',"content",m.d); set('link[rel="canonical"]',"href",url);
   set('meta[property="og:title"]',"content",m.t); set('meta[property="og:description"]',"content",m.d); set('meta[property="og:url"]',"content",url);
+  document.querySelectorAll('script[data-schema="home"]').forEach(e=>e.remove());
+  if(!parts.length){ const sc=document.createElement('script'); sc.type='application/ld+json'; sc.setAttribute('data-schema','home'); sc.textContent=JSON.stringify(homeSchema()); document.head.appendChild(sc); }
   track("page_view",{page_title:m.t});
 }
 

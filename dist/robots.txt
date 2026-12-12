@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /bedankt
+Disallow: /bewerken
 Sitemap: https://www.tbmedsolutions.nl/sitemap.xml

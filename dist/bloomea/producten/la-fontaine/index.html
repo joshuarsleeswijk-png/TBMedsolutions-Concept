@@ -10,6 +10,48 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/assets/site.webmanifest">
 <meta name="theme-color" content="#173B4F">
+<script id="ov-data" type="application/json">{"text":{},"img":{}}</script>
+<script>
+/* Aanpassingen van TB Medsolutions zelf (via /bewerken). Tekst wordt vervangen op basis van de oorspronkelijke tekst,
+   foto's op basis van het oorspronkelijke pad. Bron: /content/overrides.json, bij de build ook in #ov-data gezet. */
+(function(){
+  var norm=function(t){return (t||"").replace(/\s+/g," ").trim();};
+  var OV={text:{},img:{}}; try{OV=JSON.parse(document.getElementById("ov-data").textContent)||OV;}catch(e){}
+  var SKIP={SCRIPT:1,STYLE:1,NOSCRIPT:1,TEXTAREA:1,OPTION:1,TITLE:1};
+  function applyText(root,map){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,list=[];
+    while((n=w.nextNode())) list.push(n);
+    list.forEach(function(n){
+      var p=n.parentNode; if(!p||SKIP[p.nodeName]||(p.closest&&p.closest(".ov-t,#ov-bar,#ov-pop,#ov-help"))) return;
+      var k=n.__ovKey||norm(n.data); if(!k) return;
+      if(Object.prototype.hasOwnProperty.call(map,k)){ var m=n.data.match(/^(\s*)[\s\S]*?(\s*)$/); var v=m[1]+map[k]+m[2]; n.__ovKey=k; if(n.data!==v) n.data=v; }
+      else if(n.__ovKey && n.data!==n.__ovKey){ /* aanpassing teruggedraaid */ var m2=n.data.match(/^(\s*)[\s\S]*?(\s*)$/); n.data=m2[1]+n.__ovKey+m2[2]; }
+    });
+  }
+  function applyImg(root,map){
+    var els=root.querySelectorAll?root.querySelectorAll("img,video[poster]"):[]; if(root.nodeName==="IMG") els=[root];
+    Array.prototype.forEach.call(els,function(el){
+      var attr=el.nodeName==="VIDEO"?"poster":"src"; var o=el.getAttribute("data-ov-orig")||el.getAttribute(attr); if(!o) return;
+      if(map[o]){ if(!el.hasAttribute("data-ov-orig")) el.setAttribute("data-ov-orig",o); if(el.getAttribute(attr)!==map[o]) el.setAttribute(attr,map[o]); el.removeAttribute("srcset"); }
+      else if(el.hasAttribute("data-ov-orig") && el.getAttribute(attr)!==o && !/^data:/.test(el.getAttribute(attr)||"")){ el.setAttribute(attr,o); }
+    });
+  }
+  function maps(){ var x=window.TBOV.extra||{text:{},img:{}}; return {text:Object.assign({},OV.text,x.text),img:Object.assign({},OV.img,x.img)}; }
+  function apply(root){ var m=maps(); root=root||document.body; if(!root) return; applyText(root,m.text); applyImg(root,m.img); }
+  window.TBOV={norm:norm,apply:apply,get data(){return OV;},set data(v){OV=v;},extra:null};
+  document.addEventListener("DOMContentLoaded",function(){
+    new MutationObserver(function(ms){ ms.forEach(function(m){ m.addedNodes.forEach(function(nd){ if(nd.nodeType===1&&!(nd.closest&&nd.closest("#ov-bar,#ov-pop,#ov-help,.ov-t"))&&!(nd.classList&&nd.classList.contains("ov-t"))) apply(nd); else if(nd.nodeType===3&&nd.parentNode&&!(nd.parentNode.closest&&nd.parentNode.closest(".ov-t,#ov-bar,#ov-pop,#ov-help"))) applyText(nd.parentNode,maps().text); }); }); }).observe(document.body,{childList:true,subtree:true});
+    fetch("/content/overrides.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+      if(!j) return; j.text=j.text||{}; j.img=j.img||{}; if(JSON.stringify(j)===JSON.stringify(OV)) return;
+      OV=j; document.getElementById("ov-data").textContent=JSON.stringify(j); apply(document.body);
+    }).catch(function(){});
+    /* Bewerkmodus alleen laden voor ingelogde beheerders, op /bewerken of vanuit een uitnodigingsmail */
+    var needs=/^\/(bewerken|admin)\/?$/.test(location.pathname)||/(invite|recovery|confirmation|email_change)_token=|access_token=/.test(location.hash);
+    try{ if(localStorage.getItem("gotrue.user")) needs=true; }catch(e){}
+    if(needs){ var sc=document.createElement("script"); sc.src="/assets/editor/editor.js?v=1"; document.head.appendChild(sc); }
+  });
+})();
+</script>
 <script>
 /* Consent Mode v2: alles standaard geweigerd tot de bezoeker kiest in de cookiebanner. */
 window.dataLayer = window.dataLayer || [];
@@ -3289,6 +3331,7 @@ function routeMeta(parts){
   const b = parts[0]; const B = BRANDS[b]; const p1=parts[1], p2=parts[2];
   if(!parts.length) return {t:"Bloomea en Winback apparatuur in Nederland | TB Medsolutions", d:"TB Medsolutions levert Bloomea-apparatuur aan huidspecialisten en Winback TECAR-apparatuur aan fysiotherapeuten in Nederland. Met training, marketing en financiering. Apparatuur vanaf €2.799."};
   if(b==="kennismaking") return {t:`Plan een kennismaking | ${site}`, d:"Laat je gegevens achter, dan bellen we je terug voor een vrijblijvend gesprek van 30 minuten over wat de apparatuur je praktijk oplevert."};
+  if(b==="bewerken"||b==="admin") return {t:`Website aanpassen | ${site}`, d:"Inloggen voor TB Medsolutions."};
   if(b==="bedankt") return {t:`Bedankt | ${site}`, d:"We hebben je aanvraag ontvangen en nemen snel contact met je op."};
   if(b==="privacy") return {t:`Privacyverklaring | ${site}`, d:"Hoe TB Medsolutions omgaat met je persoonsgegevens."};
   if(b==="algemene-voorwaarden") return {t:`Algemene voorwaarden | ${site}`, d:"De algemene voorwaarden van TB Medsolutions."};
@@ -3339,6 +3382,13 @@ function router(){
   if(parts.length===0){
     applyBrandChrome(null);
     html = renderGate();
+  } else if(parts[0]==="bewerken" || parts[0]==="admin"){
+    applyBrandChrome(null);
+    html = `<section style="min-height:60vh;display:grid;place-items:center;"><div class="wrap" style="max-width:560px;text-align:center;">
+      <p class="label">Alleen voor TB Medsolutions</p><h1 class="h2">Website aanpassen</h1>
+      <p class="lede" style="margin:14px auto 22px;">Log in om teksten en foto's op de website aan te passen.</p>
+      <button class="btn btn-primary" onclick="window.TBEDIT ? TBEDIT.login() : location.reload()">Inloggen</button>
+      <p class="cta-sub" style="margin-top:14px;">Nog geen account? Je krijgt een uitnodiging per mail van Joshua.</p></div></section>`;
   } else if(["kennismaking","bedankt","privacy","algemene-voorwaarden","disclaimer","over-ons","contact"].includes(parts[0])){
     applyBrandChrome(null);
     html = renderStatic(parts);
@@ -3363,6 +3413,7 @@ function router(){
   }
 
   app.innerHTML = html;
+  try{ window.TBOV && TBOV.apply(document.body); }catch(e){}
   applyRouteMeta(parts);
   if(scrollTarget){
     setTimeout(()=>{ const el = document.getElementById(scrollTarget); if(el){ el.scrollIntoView({behavior:"instant", block:"start"}); } else { try{ window.scrollTo({top:0, behavior:"instant"}); }catch(e){} } }, 0);

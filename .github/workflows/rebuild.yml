@@ -1,0 +1,41 @@
+# Na een aanpassing via de bewerkmodus (/bewerken) worden de voorgerenderde pagina's opnieuw gebouwd,
+# zodat ook Google de nieuwe teksten en foto's ziet. Bezoekers zien de aanpassing al direct.
+name: Herbouw na aanpassing
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/content/**'
+      - 'site/assets/uploads/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Playwright installeren
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Site bouwen
+        run: |
+          node site/tools/server.js &
+          sleep 2
+          node site/tools/build.js
+      - name: Opslaan
+        run: |
+          git config user.name "TB Medsolutions build"
+          git config user.email "build@tbmedsolutions.nl"
+          git add dist
+          if git diff --cached --quiet; then echo "Geen wijzigingen"; exit 0; fi
+          git commit -m "Herbouw na aanpassing via bewerkmodus"
+          if ! git pull --rebase origin main; then git rebase --abort; echo "Er is intussen een nieuwere aanpassing; die run bouwt opnieuw."; exit 0; fi
+          git push origin HEAD:main

@@ -316,13 +316,15 @@
   /* Klikt ze tijdens bewerken toch op terug in de browser: pagina opnieuw inpakken */
   window.addEventListener("popstate", function(){ if(editing) setTimeout(function(){ wrapAll(document.body); },50); });
 
-  var sc=document.createElement("script"); sc.src="/assets/editor/identity.js";
+  var sc=document.createElement("script"); sc.src="/assets/editor/identity.js?v=2";
   sc.onload=function(){
     var ni=window.netlifyIdentity;
-    ni.on("init", function(u){ if(u) onLogin(u); else if(/^\/(bewerken|admin)\/?$/.test(location.pathname)) ni.open("login"); });
+    /* de widget start zichzelf bij het laden; daarna alleen taal en gebeurtenissen koppelen */
+    if(ni.setLocale) ni.setLocale("nl");
     ni.on("login", onLogin);
     ni.on("logout", onLogout);
-    ni.init({locale:"nl"});
+    var u=ni.currentUser();
+    if(u) onLogin(u); else if(/^\/(bewerken|admin)\/?$/.test(location.pathname) && !/_token=/.test(location.hash)) ni.open("login");
   };
   document.head.appendChild(sc);
 })();

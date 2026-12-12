@@ -49,7 +49,7 @@
     /* Bewerkmodus alleen laden voor ingelogde beheerders, op /bewerken of vanuit een uitnodigingsmail */
     var needs=/^\/(bewerken|admin)\/?$/.test(location.pathname)||/(invite|recovery|confirmation|email_change)_token=|access_token=/.test(location.hash);
     try{ if(localStorage.getItem("gotrue.user")) needs=true; }catch(e){}
-    if(needs){ var sc=document.createElement("script"); sc.src="/assets/editor/editor.js?v=1"; document.head.appendChild(sc); }
+    if(needs){ var sc=document.createElement("script"); sc.src="/assets/editor/editor.js?v=2"; document.head.appendChild(sc); }
   });
 })();
 </script>
